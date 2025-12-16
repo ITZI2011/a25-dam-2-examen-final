@@ -122,8 +122,8 @@ Pour Option 3 :
 
 ## **Instructions pratiques :**
 
-1. Créez un nouveau repository GitHub à partir du code fourni
-2. Travaillez sur une branche nommée "examen-nom-prenom"
+1. Créez un fork partir du code fourni
+2. Travaillez sur une branche nommée "branche-examen-final"
 3. À la fin des 2 heures, créez une Pull Request vers la branche main
 4. Incluez dans la description de la PR :
    - Votre nom et prénom
