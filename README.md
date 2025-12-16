@@ -1,6 +1,6 @@
 # **Examen de Développement Flutter - Architecture MVVM**
 
-**Durée :** 2 heures  
+**Durée :** 2 heures (mais je vous laisse 3 heures)  
 **Sujet :** Application Calculatrice avec architecture MVVM  
 **Modalités :** Travail individuel, documents autorisés, utilisation d'internet pour documentation officielle uniquement
 
@@ -8,19 +8,19 @@
 
 ## **Partie 1 : Questions théoriques (30%)**
 
-### **Question 1 : Architecture MVVM (10 points)**
+### **Question 1 : Architecture MVVM**
 
 1. Nommez les trois composants de l'architecture MVVM et décrivez la responsabilité de chacun dans le contexte de l'application calculatrice.
 2. Expliquez le rôle de `ChangeNotifier` et `notifyListeners()` dans le ViewModel. Quelle est l'alternative à `ChangeNotifier` dans Flutter ?
 3. Pourquoi utilise-t-on `Consumer<CalculatorViewModel>` au lieu de `Provider.of<CalculatorViewModel>` dans certaines parties de la View ?
 
-### **Question 2 : Séparation des préoccupations (10 points)**
+### **Question 2 : Séparation des préoccupations**
 
 1. La classe `Calculation` dans le dossier `models/` est immuable (tous les champs sont `final`). Quel est l'avantage de cette immutabilité dans le contexte de l'architecture MVVM ?
 2. Pourquoi les variables dans `CalculatorViewModel` sont-elles préfixées par un underscore (`_display`, `_history`, etc.) ? Quelle règle de Dart cela respecte-t-il ?
 3. Dans `calculator_viewmodel.dart`, la méthode `calculateResult()` contient un `switch` sur `_pendingOperation`. Comment cette logique pourrait-elle être refactorée pour respecter le principe Open/Closed (SOLID) ?
 
-### **Question 3 : Comparaison d'architectures (10 points)**
+### **Question 3 : Comparaison d'architectures**
 
 1. Comparez l'approche `setState()` de `StatefulWidget` avec l'approche `notifyListeners()` de `ChangeNotifier`. Donnez un avantage et un inconvénient pour chaque approche.
 2. Si vous deviez migrer cette application vers une architecture BLoC, quels seraient les principaux changements à apporter au ViewModel ?
